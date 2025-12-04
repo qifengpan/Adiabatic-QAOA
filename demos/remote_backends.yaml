@@ -1,0 +1,9 @@
+
+vqpu0:
+  url: http://localhost:8090
+  poll_secs: 2
+  poll_retries: 100
+  exclusive_access: false
+  exclusive_access_token: NOT_USED
+  use_default_contrast_settings: true
+
